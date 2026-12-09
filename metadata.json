@@ -1,0 +1,6 @@
+{
+  "name": "Sector Zero",
+  "description": "Hyper-realistic 3D first-person survival chase through an abandoned neon-lit industrial complex hunted by a relentless biomechanical predator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
